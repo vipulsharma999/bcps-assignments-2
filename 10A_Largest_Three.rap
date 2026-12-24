@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Largest among three numbers" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>A, B, C</input>
+    <decision>A &gt;= B AND A &gt;= C</decision>
+    <assign_yes>largest = A</assign_yes>
+    <decision_else>B &gt;= A AND B &gt;= C</decision_else>
+    <assign_yes_else>largest = B</assign_yes_else>
+    <assign_no>largest = C</assign_no>
+    <output>largest</output>
+    <end />
+  </main>
+</raptor_flowchart>

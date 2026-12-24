@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Sum of digits" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>N</input>
+    <assign>temp = ABS(N); sum = 0</assign>
+    <loop>WHILE temp &gt; 0</loop>
+    <assign>digit = temp MOD 10</assign>
+    <assign>sum = sum + digit</assign>
+    <assign>temp = FLOOR(temp / 10)</assign>
+    <output>sum</output>
+    <end />
+  </main>
+</raptor_flowchart>

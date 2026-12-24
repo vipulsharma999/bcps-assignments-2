@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Reverse a number" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>N</input>
+    <assign>temp = N; reverse = 0</assign>
+    <loop>WHILE temp &gt; 0</loop>
+    <assign>digit = temp MOD 10</assign>
+    <assign>reverse = reverse * 10 + digit</assign>
+    <assign>temp = FLOOR(temp / 10)</assign>
+    <output>reverse</output>
+    <end />
+  </main>
+</raptor_flowchart>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Fibonacci series" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>N</input>
+    <assign>a = 0; b = 1; count = 1</assign>
+    <loop>WHILE count &lt;= N</loop>
+    <output>a</output>
+    <assign>next = a + b</assign>
+    <assign>a = b; b = next</assign>
+    <assign>count = count + 1</assign>
+    <end />
+  </main>
+</raptor_flowchart>

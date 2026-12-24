@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Even numbers in a range" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>L, U</input>
+    <assign>i = L</assign>
+    <loop>WHILE i &lt;= U</loop>
+    <decision>i MOD 2 = 0</decision>
+    <output_yes>i</output_yes>
+    <assign>i = i + 1</assign>
+    <end />
+  </main>
+</raptor_flowchart>

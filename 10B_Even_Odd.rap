@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Even or odd" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>N</input>
+    <decision>N MOD 2 = 0</decision>
+    <output_yes>Even</output_yes>
+    <output_no>Odd</output_no>
+    <end />
+  </main>
+</raptor_flowchart>

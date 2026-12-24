@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Area of a rectangle" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>length, breadth</input>
+    <assign>area = length * breadth</assign>
+    <output>area</output>
+    <end />
+  </main>
+</raptor_flowchart>

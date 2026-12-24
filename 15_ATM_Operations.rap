@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="ATM menu simulation" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <assign>balance = 5000</assign>
+    <output>1 Balance Inquiry; 2 Withdrawal; 3 Deposit; 4 Exit</output>
+    <input>choice</input>
+    <decision>choice = 1</decision>
+    <output_yes>balance</output_yes>
+    <decision_else>choice = 2</decision_else>
+    <input_withdraw>amount</input_withdraw>
+    <decision_withdraw>amount &gt; 0 AND amount &lt;= balance</decision_withdraw>
+    <assign_withdraw>balance = balance - amount</assign_withdraw>
+    <decision_deposit>choice = 3</decision_deposit>
+    <input_deposit>amount</input_deposit>
+    <decision_deposit_valid>amount &gt; 0</decision_deposit_valid>
+    <assign_deposit>balance = balance + amount</assign_deposit>
+    <output_updated>updated balance</output_updated>
+    <output_exit>Thank you / Invalid choice</output_exit>
+    <end />
+  </main>
+</raptor_flowchart>

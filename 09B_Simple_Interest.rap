@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Simple interest" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>P, R, T</input>
+    <assign>SI = (P * R * T) / 100</assign>
+    <output>SI</output>
+    <end />
+  </main>
+</raptor_flowchart>

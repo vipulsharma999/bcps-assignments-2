@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Armstrong number check" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>N</input>
+    <assign>digits = count_digits(N); temp = N; total = 0</assign>
+    <loop>WHILE temp &gt; 0</loop>
+    <assign>digit = temp MOD 10</assign>
+    <assign>total = total + digit ^ digits</assign>
+    <assign>temp = FLOOR(temp / 10)</assign>
+    <decision>total = N</decision>
+    <output_yes>Armstrong</output_yes>
+    <output_no>Not Armstrong</output_no>
+    <end />
+  </main>
+</raptor_flowchart>

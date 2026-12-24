@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<raptor_flowchart title="Salary with allowances" format_note="generic-xml-flowchart; native Avalonia schema unverified">
+  <main>
+    <start />
+    <input>basic, hra_rate, da_rate</input>
+    <assign>HRA = basic * hra_rate / 100</assign>
+    <assign>DA = basic * da_rate / 100</assign>
+    <assign>gross = basic + HRA + DA</assign>
+    <output>HRA, DA, gross</output>
+    <end />
+  </main>
+</raptor_flowchart>
